@@ -1,10 +1,10 @@
 # decision-model-router
 
 基于 **Spring Boot 4.2.0** 与 **AgentScope Java 2.0.5** 的 JEV 决策客户端 Starter。
-通过 `loongmain.model-router.decision.*` 配置多个厂商和模型别名，业务代码按「厂商 key + 模型别名」
+通过 `lykke.model-router.decision.*` 配置多个厂商和模型别名，业务代码按「厂商 key + 模型别名」
 取得 AgentScope 官方的 `JevClient`。
 
-Java 包名：`io.github.loongmain.modelrouter.decision`。
+Java 包名：`io.github.lykketreff.modelrouter.decision`。
 
 当前版本为 `0.1.0-SNAPSHOT`，由父项目 `agent-starter-parent` 管理版本和依赖坐标。
 
@@ -43,9 +43,9 @@ OpenRouter 接入本项目，只需要修改 `base-url` 和 `api-key`，不需�
 <dependencyManagement>
     <dependencies>
         <dependency>
-            <groupId>io.github.loongmain</groupId>
+            <groupId>io.github.lykketreff</groupId>
             <artifactId>agent-starter-parent</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>0.1.1</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>
@@ -53,7 +53,7 @@ OpenRouter 接入本项目，只需要修改 `base-url` 和 `api-key`，不需�
 </dependencyManagement>
 
 <dependency>
-    <groupId>io.github.loongmain</groupId>
+    <groupId>io.github.lykketreff</groupId>
     <artifactId>decision-model-router</artifactId>
 </dependency>
 ```
@@ -61,7 +61,7 @@ OpenRouter 接入本项目，只需要修改 `base-url` 和 `api-key`，不需�
 ## 配置
 
 ```yaml
-loongmain:
+lykketreff:
   model-router:
     decision:
       default-provider: typesafe
@@ -107,7 +107,7 @@ loongmain:
 OpenRouter 的 System One 端点兼容 TypeSafe 客户端，可以把 OpenRouter 当作一个 JEV 厂商配置：
 
 ```yaml
-loongmain:
+lykke:
   model-router:
     decision:
       default-provider: openrouter
@@ -219,7 +219,7 @@ POM 已包含 Maven Central 所需元数据、Apache-2.0 LICENSE、Source/Javado
 mvn -f pom.xml clean deploy
 ```
 
-发布前请确认 `central` server、GPG 私钥和 `io.github.loongmain` namespace 均已正确配置。
+发布前请确认 `central` server、GPG 私钥和 `io.github.lykketreff` namespace 均已正确配置。
 Maven 3.10+ 的 `repositoryOrigins` 配置见父项目 README。
 
 完整配置示例见 [application-example.yml](src/main/resources/application-example.yml)。

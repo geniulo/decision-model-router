@@ -49,14 +49,14 @@ class DecisionRouterAutoConfigurationTest {
     void bindsDecisionConfigurationAndUsesHttpTransportBean() {
         contextRunner
                 .withPropertyValues(
-                        "loongmain.model-router.decision.default-provider=typesafe",
-                        "loongmain.model-router.decision.providers.typesafe.base-url=http://typesafe.test",
-                        "loongmain.model-router.decision.providers.typesafe.api-key=test-key",
-                        "loongmain.model-router.decision.providers.typesafe.timeout=2s",
-                        "loongmain.model-router.decision.providers.typesafe.max-retries=1",
-                        "loongmain.model-router.decision.providers.typesafe.initial-backoff=10ms",
-                        "loongmain.model-router.decision.providers.typesafe.default-model=decisions",
-                        "loongmain.model-router.decision.providers.typesafe.models.decisions.model-name=jev-1.14.0")
+                        "lykke.model-router.decision.default-provider=typesafe",
+                        "lykke.model-router.decision.providers.typesafe.base-url=http://typesafe.test",
+                        "lykke.model-router.decision.providers.typesafe.api-key=test-key",
+                        "lykke.model-router.decision.providers.typesafe.timeout=2s",
+                        "lykke.model-router.decision.providers.typesafe.max-retries=1",
+                        "lykke.model-router.decision.providers.typesafe.initial-backoff=10ms",
+                        "lykke.model-router.decision.providers.typesafe.default-model=decisions",
+                        "lykke.model-router.decision.providers.typesafe.models.decisions.model-name=jev-1.14.0")
                 .run(context -> {
                     assertNull(context.getStartupFailure());
 

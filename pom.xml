@@ -17,7 +17,7 @@
 
     <name>decision-model-router</name>
     <description>Configuration-driven AgentScope JEV decision model starter</description>
-    <url>https://github.com/loongmain/decision-model-router</url>
+    <url>https://github.com/lykketreff/decision-model-router</url>
 
     <licenses>
         <license>
@@ -36,9 +36,9 @@
     </developers>
 
     <scm>
-        <connection>scm:git:https://github.com/loongmain/decision-model-router.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com/loongmain/decision-model-router.git</developerConnection>
-        <url>https://github.com/loongmain/decision-model-router</url>
+        <connection>scm:git:https://github.com/lykketreff/decision-model-router.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/lykketreff/decision-model-router.git</developerConnection>
+        <url>https://github.com/lykketreff/decision-model-router</url>
     </scm>
 
     <dependencies>
