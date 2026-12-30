@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.decision;
+package io.github.lykketreff.modelrouter.decision;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
@@ -29,7 +29,7 @@ import java.util.Map;
  * <p>AgentScope Java 2.0.5 内置的 decisions 能力只有 JEV（System One），因此当前厂商配置中的
  * 协议固定为 JEV；不同厂商 key 可以指向不同的 JEV 兼容服务地址和 API Key。
  */
-@ConfigurationProperties(prefix = "loongmain.model-router.decision", ignoreUnknownFields = false)
+@ConfigurationProperties(prefix = "lykke.model-router.decision", ignoreUnknownFields = false)
 public class DecisionRouterProperties {
 
     /**

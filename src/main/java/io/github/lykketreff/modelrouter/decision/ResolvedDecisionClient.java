@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.decision;
+package io.github.lykketreff.modelrouter.decision;
 
 import java.time.Duration;
 

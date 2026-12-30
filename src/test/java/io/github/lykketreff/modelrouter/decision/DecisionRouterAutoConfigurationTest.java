@@ -1,4 +1,4 @@
-package io.github.loongmain.modelrouter.decision;
+package io.github.lykketreff.modelrouter.decision;
 
 import io.agentscope.core.util.JsonUtils;
 import io.agentscope.extensions.judge.jev.ChoiceAnswer;

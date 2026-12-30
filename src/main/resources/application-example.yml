@@ -6,7 +6,7 @@
 # 3) api-key / base-url / timeout / retry 都是厂商级配置；
 # 4) models 下的模型别名对应 JevClient 的 model 配置。
 # ============================================================================
-loongmain:
+lykke:
   model-router:
     decision:
       default-provider: typesafe

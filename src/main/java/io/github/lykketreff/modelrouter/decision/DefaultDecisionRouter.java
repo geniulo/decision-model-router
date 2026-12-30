@@ -1,8 +1,8 @@
-package io.github.loongmain.modelrouter.decision;
+package io.github.lykketreff.modelrouter.decision;
 
 import io.agentscope.extensions.judge.jev.JevClient;
-import io.github.loongmain.modelrouter.decision.DecisionRouterProperties.ModelConfig;
-import io.github.loongmain.modelrouter.decision.DecisionRouterProperties.ProviderConfig;
+import io.github.lykketreff.modelrouter.decision.DecisionRouterProperties.ModelConfig;
+import io.github.lykketreff.modelrouter.decision.DecisionRouterProperties.ProviderConfig;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
